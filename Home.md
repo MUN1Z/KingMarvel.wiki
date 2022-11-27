@@ -1,6 +1,6 @@
 # **Welcome to the KingMarvel wiki!**
 
-## # Objetivo
+## Objetivo
 
 O objetivo principal do projeto é desenvolver um sistema para listar e detalhar os dados de personagens da Marvel, e além disso, ser possível com que o usuário realize ações para como favoritar e desfavoritar os personagens de sua escolha (No máximo 5 personagens).
 O sistema terá uma integração direta com a API da Marvel, que é responsável por entregar diversos dados sobre os seus personagens e séries. Além de possuir um banco de dados em onde inicialmente ficará armazenado as informações de quais personagens foram favoritos. 
