@@ -29,6 +29,8 @@ Desenvolver componentes necessários para a favoritar e desfavoritar personagens
 
 Desenvolver o endpoint, serviço, repositório e testes necessários para a favoritar e desfavoritar personagens no BackEnd.
 
+Limitar a 5 personagens favoritos.
+
 **Ordenar Personagens:**
 
 Exibir personagens ordenados pelo Favorito e Nome.
