@@ -31,6 +31,12 @@ Desenvolver o endpoint, serviço, repositório e testes necessários para a favo
 
 **Ordenar Personagens:**
 
+Exibir personagens ordenados pelo Favorito e Nome.
+
 **Filtrar Personagens:**
 
+Filtrar personagens por Nome, Todos/Favoritos.
+
 **Detalhar Personagem:**
+
+Exibir um modal com detalhes do personagem.
